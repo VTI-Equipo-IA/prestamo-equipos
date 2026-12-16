@@ -4,6 +4,7 @@ version = "0.1.0"
 description = "Sistema de préstamo de equipos (repositorio de ejercicios del curso)"
 requires-python = ">=3.12"
 dependencies = [
+    "due-reminders>=1.2.0",
     "fastapi>=0.168.1",
     "pydantic-settings>=2.16.4",
     "uvicorn>=0.57.0",

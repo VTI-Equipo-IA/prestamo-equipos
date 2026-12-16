@@ -2,7 +2,7 @@ from datetime import date
 
 from fastapi import FastAPI, HTTPException, Query, Response, status
 
-from app import export, loans, repository
+from app import export, loans, reminders, repository
 from app.db import ConnectionDep
 from app.schemas import Equipment, Loan, LoanCreate, LoanExtend
 
@@ -62,3 +62,15 @@ def overdue_loans(conn: ConnectionDep):
 def export_loans(conn: ConnectionDep):
     csv_text = export.loans_to_csv(repository.list_loans(conn))
     return Response(csv_text, media_type="text/csv")
+
+
+@app.get("/loans/due-soon", response_model=list[Loan])
+def loans_due_soon(conn: ConnectionDep, days: int = 3):
+    """Préstamos que vencen dentro de los próximos `days` días."""
+    return reminders.loans_due_soon(conn, today(), days)
+
+
+@app.post("/loans/reminders")
+def send_reminders(conn: ConnectionDep, days: int = 3):
+    sent = reminders.send_reminders(conn, today(), days)
+    return {"sent": sent}

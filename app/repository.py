@@ -61,6 +61,15 @@ def list_overdue_loans(conn: sqlite3.Connection, today: date) -> list[dict]:
     return [dict(row) for row in rows]
 
 
+def list_loans_due_between(conn: sqlite3.Connection, start: date, end: date) -> list[dict]:
+    rows = conn.execute(
+        "SELECT * FROM loans WHERE returned_on IS NULL AND due_date >= ? AND due_date < ? "
+        "ORDER BY due_date",
+        (start.isoformat(), end.isoformat()),
+    ).fetchall()
+    return [dict(row) for row in rows]
+
+
 def list_loans(conn: sqlite3.Connection) -> list[dict]:
     return [dict(row) for row in conn.execute("SELECT * FROM loans ORDER BY id").fetchall()]
 
