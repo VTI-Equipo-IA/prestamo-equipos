@@ -1,4 +1,4 @@
-# Fragmento 7. Origen: app/loans.py y app/main.py
+# Fragmento 7
 import sqlite3
 from datetime import date, timedelta
 

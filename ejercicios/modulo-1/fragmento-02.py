@@ -1,4 +1,4 @@
-# Fragmento 2. Origen: app/repository.py
+# Fragmento 2
 import sqlite3
 
 from fastapi import FastAPI, Query

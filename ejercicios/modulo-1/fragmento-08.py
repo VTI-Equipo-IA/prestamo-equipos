@@ -1,4 +1,4 @@
-# Fragmento 8. Origen: app/repository.py
+# Fragmento 8
 import sqlite3
 from datetime import date
 

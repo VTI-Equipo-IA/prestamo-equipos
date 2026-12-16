@@ -1,4 +1,4 @@
-# Fragmento 5. Origen: app/notifications.py
+# Fragmento 5
 import json
 import urllib.request
 

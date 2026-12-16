@@ -1,4 +1,4 @@
-# Fragmento 4. Origen: app/repository.py
+# Fragmento 4
 import sqlite3
 
 

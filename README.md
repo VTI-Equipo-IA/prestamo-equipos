@@ -1,6 +1,6 @@
 # Préstamo de equipos
 
-Repositorio de ejercicios del curso **Técnicas de desarrollo con Inteligencia Artificial**. Es un sistema pequeño que administra el préstamo de equipos (notebooks, proyectores y cámaras) de un pañol. Este repositorio no se modifica ni se entrega. Es la fuente de las actividades de los módulos 1 y 4.
+Repositorio de ejercicios del curso **Técnicas de desarrollo con Inteligencia Artificial**. Es un sistema pequeño que administra el préstamo de equipos (notebooks, proyectores y cámaras) de un pañol. Este repositorio no se entrega. Es la fuente de las actividades de los módulos 1, 4 y 5. Solo lo modificas en tu equipo, sin hacer commit ni push, cuando una actividad lo pide.
 
 ## Actividades
 
@@ -9,7 +9,7 @@ Repositorio de ejercicios del curso **Técnicas de desarrollo con Inteligencia A
 | 1.6 Detección de defectos en ocho fragmentos | `ejercicios/modulo-1/` |
 | 4.4 Revisión de un PR | PR abierto "Recordatorios de devolución" e instrucciones en `ejercicios/modulo-4/` |
 | 4.5 Introducir defectos para evaluar las pruebas | `ejercicios/modulo-4/` |
-| 5.5 Crear una skill | Se usa el mismo PR de la unidad 4.4 |
+| 5.5 Crear una skill | El mismo PR de la unidad 4.4 e instrucciones en `ejercicios/modulo-5/` |
 
 ## Puesta en marcha
 

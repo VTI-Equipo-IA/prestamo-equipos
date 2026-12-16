@@ -11,7 +11,7 @@ Las categorías son las siguientes.
 
 ## Qué hacer
 
-1. Lee cada fragmento con calma. Puedes compararlo con el código real en `app/`, consultar la documentación oficial y ejecutar código, pero no le pidas la respuesta a un modelo.
+1. Lee cada fragmento con calma. Puedes consultar la documentación oficial y ejecutar código, pero no le pidas la respuesta a un modelo.
 2. Para cada fragmento decide si tiene un defecto o si es correcto.
 3. Si tiene un defecto, indica en el formulario de entrega lo siguiente.
    - **Dónde está.** Línea o líneas.

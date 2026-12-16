@@ -1,4 +1,4 @@
-# Fragmento 3. Origen: app/loans.py
+# Fragmento 3
 from datetime import date, timedelta
 
 LOAN_DAYS = {"notebook": 7, "proyector": 2, "camara": 3}

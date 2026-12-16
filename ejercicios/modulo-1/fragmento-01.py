@@ -1,4 +1,4 @@
-# Fragmento 1. Origen: app/schemas.py
+# Fragmento 1
 from datetime import date
 
 from pydantic import BaseModel, validator
@@ -26,6 +26,7 @@ class Loan(BaseModel):
     loaned_on: date
     due_date: date
     returned_on: date | None
+    extended: bool
     fee: int
 
     class Config:

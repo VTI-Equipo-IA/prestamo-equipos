@@ -1,4 +1,4 @@
-# Fragmento 6. Origen: app/export.py
+# Fragmento 6
 from fastapi import FastAPI, Response
 from sqlite_csv_export import rows_to_csv
 
