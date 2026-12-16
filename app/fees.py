@@ -4,7 +4,7 @@ from datetime import date
 
 DAILY_FEE = 1000  # Pesos por día de atraso.
 GRACE_DAYS = 1  # Días de atraso que no se cobran.
-MAX_FEE = 15000  # Tope de la multa por préstamo.
+MAX_FEE = 20000  # Tope de la multa por préstamo.
 CATEGORY_MULTIPLIER = {"camara": 2}  # Las cámaras tienen más demanda y se cobran al doble.
 
 
