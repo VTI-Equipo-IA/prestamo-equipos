@@ -1,0 +1,36 @@
+[project]
+name = "prestamo-equipos"
+version = "0.1.0"
+description = "Sistema de préstamo de equipos (repositorio de ejercicios del curso)"
+requires-python = ">=3.12"
+dependencies = [
+    "fastapi>=0.168.1",
+    "pydantic-settings>=2.16.4",
+    "uvicorn>=0.57.0",
+]
+
+[tool.uv]
+package = false
+
+[tool.ruff]
+line-length = 100
+target-version = "py312"
+extend-exclude = ["ejercicios"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
+
+[tool.coverage.run]
+source = ["app"]
+
+[dependency-groups]
+dev = [
+    "httpx2>=2.18.1",
+    "pytest>=9.2.0",
+    "pytest-cov>=7.1.0",
+    "ruff>=0.17.7",
+]
